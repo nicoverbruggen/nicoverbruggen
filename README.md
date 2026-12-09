@@ -23,7 +23,7 @@ I still maintain the project and it remains under development because I believe 
 
 As part of curating a personal [collection of fonts for e-readers](https://github.com/nicoverbruggen/ebook-fonts) I've done various deep dives into understanding the ins and outs of font rendering on Kobo devices.
 
-I've also worked on turning an existing typeface into [Libron](https://github.com/nicoverbruggen/libron), a font reminiscent of Bookerly. This variant originally started as [Readerly](https://github.com/nicoverbruggen/readerly), which is now retired. and I also maintain some font derivatives like [Cartisse](https://github.com/nicoverbruggen/cartisse) and [Sourcerer](https://github.com/nicoverbruggen/sourcerer) and a tweaked version of [EB Garamond](https://github.com/nicoverbruggen/ebook-fonts).
+I've also worked on turning an existing typeface into [Libron](https://github.com/nicoverbruggen/libron), a font reminiscent of Bookerly. This variant originally started as [Readerly](https://github.com/nicoverbruggen/readerly), which is now retired. and I also maintain some font derivatives like [Amaron](https://github.com/nicoverbruggen/amaron), [Cartisse](https://github.com/nicoverbruggen/cartisse) and [Sourcerer](https://github.com/nicoverbruggen/sourcerer) and a tweaked version of [EB Garamond](https://github.com/nicoverbruggen/ebook-fonts).
 
 I've also worked on a bit of an [OpenDyslexic](https://github.com/nicoverbruggen/odys-compare) case study with various font variants for your reading pleasure.
 
