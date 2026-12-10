@@ -11,23 +11,7 @@ Many of my projects are intentionally released under an open source license (MIT
 
 ---
 
-### ❶ PHP Monitor
-
-I'm probably best known for this one. A [native application](https://github.com/nicoverbruggen/phpmon) written in Swift to make building PHP projects on the Mac a little easier. It started as a GUI companion for Laravel Valet, but it has grown quite beyond that scope at this point. 
-
-This project gained some traction in 2021 and following years and partially inspired Laravel Herd, after which it became a little less popular because the official Laravel offering became the default go-to option for new developers.
-
-I still maintain the project and it remains under development because I believe that Homebrew PHP is still the best way to get PHP up and running on your Mac, in line with other development tooling.
-
-### ❷ Fonts for e-readers
-
-As part of curating a personal [collection of fonts for e-readers](https://github.com/nicoverbruggen/ebook-fonts) I've done various deep dives into understanding the ins and outs of font rendering on Kobo devices.
-
-I've also worked on turning an existing typeface into [Libron](https://github.com/nicoverbruggen/libron), a font reminiscent of Bookerly. This variant originally started as [Readerly](https://github.com/nicoverbruggen/readerly), which is now retired. and I also maintain some font derivatives like [Amaron](https://github.com/nicoverbruggen/amaron), [Cartisse](https://github.com/nicoverbruggen/cartisse) and [Sourcerer](https://github.com/nicoverbruggen/sourcerer) and a tweaked version of [EB Garamond](https://github.com/nicoverbruggen/ebook-fonts).
-
-I've also worked on a bit of an [OpenDyslexic](https://github.com/nicoverbruggen/odys-compare) case study with various font variants for your reading pleasure.
-
-### ❸ Kobo mods & web UI
+### ❶ Kobo mods & web UI
 
 I created and maintain a few Kobo mods:
 
@@ -42,6 +26,22 @@ I created and maintain a few Kobo mods:
 I also have some [tooling for patching fonts](https://github.com/nicoverbruggen/kobo-font-fix) to make those fonts render as correctly as possible on Kobo devices running the 4.x firmware. This closely ties into my other various font projects, which are mostly intended for usage on e-reader devices (Kobo, Kindle, Boox, etc.).
 
 I have also built [KoboPatch Web UI](https://github.com/nicoverbruggen/kobopatch-webui), the easiest way to patch your Kobo with a [preset I maintain](https://github.com/nicoverbruggen/kobo-config) or patches distributed via the MobileRead forums. You can also use the website to easily install various mods and KOReader.
+
+### ❷ Fonts for e-readers
+
+As part of curating a personal [collection of fonts for e-readers](https://github.com/nicoverbruggen/ebook-fonts) I've done various deep dives into understanding the ins and outs of font rendering on Kobo devices.
+
+I've also worked on turning an existing typeface into [Libron](https://github.com/nicoverbruggen/libron), a font reminiscent of Bookerly. This variant originally started as [Readerly](https://github.com/nicoverbruggen/readerly), which is now retired. and I also maintain some font derivatives like [Amaron](https://github.com/nicoverbruggen/amaron), [Cartisse](https://github.com/nicoverbruggen/cartisse) and [Sourcerer](https://github.com/nicoverbruggen/sourcerer) and a tweaked version of [EB Garamond](https://github.com/nicoverbruggen/ebook-fonts).
+
+I've also worked on a bit of an [OpenDyslexic](https://github.com/nicoverbruggen/odys-compare) case study with various font variants for your reading pleasure.
+
+### ❸ PHP Monitor
+
+A [native application](https://github.com/nicoverbruggen/phpmon) written in Swift to make building PHP projects on the Mac a little easier. It started as a GUI companion for Laravel Valet, but it has grown quite beyond that scope at this point. 
+
+This project gained some traction in 2021 and following years and partially inspired Laravel Herd, after which it became a little less popular because the official Laravel offering became the default go-to option for new developers.
+
+I still maintain the project and it remains under development because I believe that Homebrew PHP is still the best way to get PHP up and running on your Mac, in line with other development tooling.
 
 ### ❹ Game mods
 
