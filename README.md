@@ -19,7 +19,7 @@ I created and maintain a few Kobo mods:
 - [NickelMenu](https://github.com/nicoverbruggen/NickelMenu): a fork of [NickelMenu](https://pgaskin.net/NickelMenu/) with firmware 6.x compatibility
 - [NickelModManager](https://github.com/nicoverbruggen/NickelModManager): mod manager for Kobo devices (firmware 4.x and 6.x)
 - [NickelHome](https://github.com/nicoverbruggen/NickelHome): give your Kobo a clean homescreen (firmware 4.x and 6.x)
-- [NickelTypeFix](https://github.com/nicoverbruggen/NickelTypeFix): fix typography and typesetting (firmware 4.x)
+- [NickelFix](https://github.com/nicoverbruggen/NickelFix): fix typography and typesetting (firmware 4.x and 6.x)
 - [NickelDissolve](https://github.com/nicoverbruggen/NickelDissolve): animate page turns on Kobo devices (firmware 4.x)
 - [NickelADB](https://github.com/nicoverbruggen/NickelADB): adds ADB for Kobo devices (firmware 4.x)
 
